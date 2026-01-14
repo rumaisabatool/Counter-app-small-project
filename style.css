@@ -1,0 +1,12 @@
+body{
+    background-image: url(https://img.freepik.com/free-photo/top-view-colorful-paper-sheets_23-2148187872.jpg?t=st=1768412932~exp=1768416532~hmac=d69a6fd079b9f72c87845a8565aff52c1a200937679bc2bdc58996b7ab628af9);
+}
+h1{
+    color: white;
+}
+
+
+
+img:hover{
+    transform: scale(1.05);          /* hover par thori bari */
+}
